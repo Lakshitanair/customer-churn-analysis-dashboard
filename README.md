@@ -131,6 +131,18 @@ customer-churn-analysis-dashboard/
 ![Dashboard](Screenshots/Dashboard.png)
 
 ---
+## 3D Dashboard (interactive companion)
+
+The Power BI report above is the full analysis. To present the same findings in a more visual way, I also built a 3D version where each tower is a customer group (country and age band, or number of products). Tower height shows how many customers it holds and color shows churn rate, so problem areas stand out at a glance.
+
+**[Open the live 3D dashboard](https://lakshitanair.github.io/customer-churn-analysis-dashboard/)**
+
+![3D churn dashboard preview](docs/preview.png)
+
+- Click any tower to see customers, churned customers, churn rate and a short insight.
+- Country, Gender and Active Member filters work like the Power BI slicers.
+- A flat charts view shows the same numbers as bars for exact comparison.
+- Built with JavaScript and Three.js in a single HTML file (`docs/index.html`). Only grouped totals are embedded, not customer rows. To regenerate them from the CSV, run `python scripts/build_3d_data.py` from the repo root.
 
 ## 🚀 Future Improvements
 
